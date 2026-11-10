@@ -58,11 +58,10 @@ A list of commonly used ports and protocols in networking by security  and netwo
 
 # SKILLS
 
-### 📊 SIEM
+### 📊 SIEM & XDR
 ![Splunk](https://img.shields.io/badge/-Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![SPL](https://img.shields.io/badge/-SPL-65A637?style=for-the-badge)
-![Dashboards](https://img.shields.io/badge/-Dashboards-0072b1?style=for-the-badge)
-![Alerts](https://img.shields.io/badge/-Alerts-C0392B?style=for-the-badge)
+![Microsoft Sentinel](https://img.shields.io/badge/-Microsoft%20Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Microsoft Defender](https://img.shields.io/badge/-Microsoft%20Defender-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 
 ### 🛡️ Security Operations
 ![Alert Triage](https://img.shields.io/badge/-Alert_Triage-1F618D?style=for-the-badge)
@@ -74,7 +73,7 @@ A list of commonly used ports and protocols in networking by security  and netwo
 ![MITRE ATT&CK](https://img.shields.io/badge/-MITRE_ATT%26CK-B03A2E?style=for-the-badge)
 ![Cyber Kill Chain](https://img.shields.io/badge/-Cyber_Kill_Chain-B03A2E?style=for-the-badge)
 ![CIA Triad](https://img.shields.io/badge/-CIA_Triad-B03A2E?style=for-the-badge)
-![NIST 800-53](https://img.shields.io/badge/-NIST_800--53-B03A2E?style=for-the-badge)
+![NIST 800-61](https://img.shields.io/badge/-NIST_800--61-B03A2E?style=for-the-badge)
 
 ### 🌐 Network
 ![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
