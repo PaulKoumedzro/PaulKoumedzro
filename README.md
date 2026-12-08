@@ -18,41 +18,6 @@ I'm a cybersecurity specialist focused on protecting digital environments throug
 | Data Exfiltration | <a href="https://tinyurl.com/Data-Exfiltration">Data Exfiltration Lab</a>|
 
 
-# Network & Security: TCP/IP, Ports, and Protocols
-
-A list of commonly used ports and protocols in networking by security  and network professionals to assist with configuration or investigation.
-
-| Protocol | Port(s) | Transport | Purpose | Security note |
-| --- | --- | --- | --- | --- |
-| **Application layer** | | | | |
-| **HTTP** | 80 | TCP | Web traffic | Plaintext; sniffable. Redirect to HTTPS |
-| **HTTPS** | 443 | TCP (QUIC: UDP) | Web traffic over TLS | Encrypted; check certs and TLS version |
-| **SSH / SFTP / SCP** | 22 | TCP | Encrypted remote shell and file transfer | Use keys, disable root and password login |
-| **Telnet** | 23 | TCP | Legacy remote shell | Plaintext credentials; replace with SSH |
-| **FTP** | 20, 21 | TCP | File transfer | Plaintext; use SFTP or FTPS instead |
-| **SMTP / IMAP / POP3** | 25, 587 / 143, 993 / 110, 995 | TCP | Send and retrieve email | Prefer TLS ports; watch for open relays and spoofing |
-| **DNS** | 53 | UDP (TCP for large) | Name to IP resolution | Cache poisoning, tunneling; use DNSSEC and filtering |
-| **DHCP** | 67, 68 | UDP | Automatic IP assignment | Rogue DHCP servers; use DHCP snooping |
-| **SNMP** | 161, 162 | UDP | Device monitoring and management | v1/v2c send community strings in clear; use v3 |
-| **LDAP / LDAPS** | 389 / 636 | TCP | Directory services (e.g. Active Directory) | Enumeration and injection; require LDAPS or StartTLS |
-| **SMB** | 445 | TCP | Windows file and printer sharing | Lateral movement, EternalBlue; never expose to internet |
-| **RDP** | 3389 | TCP | Remote desktop | Brute force, ransomware entry; use VPN and MFA |
-| **Transport layer** | | | | |
-| **TCP** | n/a | n/a | Reliable, ordered; 3-way handshake (SYN, SYN-ACK, ACK) | SYN floods, session hijacking; scans use SYN/FIN flags |
-| **UDP** | n/a | n/a | Connectionless, low overhead | Spoofable; reflection and amplification attacks |
-| **Internet / network layer** | | | | |
-| **IPv4 / IPv6** | n/a | n/a | Logical addressing and routing | Source spoofing, fragmentation tricks; ingress/egress filtering |
-| **ICMP** | n/a | IP proto 1 | Ping, traceroute, error reporting | Recon and ping floods; limit but do not blindly block |
-| **IPsec (IKE, ESP, AH)** | 500, 4500 | UDP / IP proto 50, 51 | VPN encryption and authentication | Weak pre-shared keys and old IKEv1 modes |
-| **Link layer** | | | | |
-| **Ethernet / Wi-Fi, ARP** | n/a | n/a | MAC addressing; ARP maps IP to MAC | ARP poisoning, MAC flooding; use port security and WPA3 |
-
-
-
-
-
-
-
 
 # SKILLS
 
@@ -73,30 +38,8 @@ A list of commonly used ports and protocols in networking by security  and netwo
 ![CIA Triad](https://img.shields.io/badge/-CIA_Triad-B03A2E?style=for-the-badge)
 ![NIST 800-61](https://img.shields.io/badge/-NIST_800--61-B03A2E?style=for-the-badge)
 
-### 🌐 Network
-![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Suricata](https://img.shields.io/badge/-Suricata-EF3B2D?style=for-the-badge)
-![Zeek](https://img.shields.io/badge/-Zeek-2E4053?style=for-the-badge)
-![TCP/IP](https://img.shields.io/badge/-TCP%2FIP-5D6D7E?style=for-the-badge)
-![DNS](https://img.shields.io/badge/-DNS-5D6D7E?style=for-the-badge)
-![DHCP](https://img.shields.io/badge/-DHCP-5D6D7E?style=for-the-badge)
 
-### 🦠 Malware Analysis
-![Static Analysis](https://img.shields.io/badge/-Static_Analysis-6C3483?style=for-the-badge)
-![Dynamic Analysis](https://img.shields.io/badge/-Dynamic_Analysis-6C3483?style=for-the-badge)
-![YARA](https://img.shields.io/badge/-YARA-6C3483?style=for-the-badge)
-![REMnux](https://img.shields.io/badge/-REMnux-6C3483?style=for-the-badge)
-![FlareVM](https://img.shields.io/badge/-FlareVM-6C3483?style=for-the-badge)
 
-### 📧 Email Security
-![Phishing Detection](https://img.shields.io/badge/-Phishing_Detection-D68910?style=for-the-badge)
-![Header Analysis](https://img.shields.io/badge/-Header_Analysis-D68910?style=for-the-badge)
-![URL De-obfuscation](https://img.shields.io/badge/-URL_De--obfuscation-D68910?style=for-the-badge)
-![M365](https://img.shields.io/badge/-M365-D83B01?style=for-the-badge)
-
-### 💻 Virtualization
-![VMware](https://img.shields.io/badge/-VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/-VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 # Certifications
 
 <div>
@@ -107,5 +50,5 @@ A list of commonly used ports and protocols in networking by security  and netwo
 </div>
 
 ## Contact
-<b>Email:</b> <div font-color="white">paulkoumedzro@gmail.com</div>  </br><b>Tel:</b> +1 (612) 434-7961
+<b>Email:</b> <div font-color="white">paulkoumedzro@gmail.com</div>  </br><b>
 
