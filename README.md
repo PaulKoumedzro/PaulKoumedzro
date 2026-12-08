@@ -1,6 +1,5 @@
 # Hello, I'm Paul Koumedzro
-<a href="https://www.linkedin.com/in/paul-koumedzro/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>    <a href="https://medium.com/@paulkoumedzro"><img src="https://img.shields.io/badge/-Medium-12100E?&style=for-the-badge&logo=medium&logoColor=white" /></a>
-</br>
+
 
 
 I'm a cybersecurity specialist focused on protecting digital environments through strategic defense and continuous learning. Rigorous academic training and practical experience have shaped my path, giving me a strong foundation in security principles, threat analysis, and incident response. I approach each challenge with analytical precision and a commitment to excellence, driven by a passion for staying ahead of the evolving cybersecurity landscape.
