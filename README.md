@@ -11,14 +11,14 @@ I'm a cybersecurity specialist focused on protecting digital environments throug
 
 | Lab                                        | Associated Project         |
 |-----------------------------------------------|----------------------------|
+| Vulnerability Management        | <a href="https://tinyurl.com/Vuln-management">Vulnerability Mangement Implementation</a>|
 | Malware Analysis with YARA        | <a href="https://tinyurl.com/YARA-for-Malware">YARA For Malware Analysis Lab</a>|
 | Malware Analysis with YARA        | <a href="https://tinyurl.com/YARA-for-Malware">YARA For Malware Analysis Lab</a>|
-| Malware Analysis with YARA        | <a href="https://tinyurl.com/YARA-for-Malware">YARA For Malware Analysis Lab</a>|
-| Malware Analysis with YARA        | <a href="https://tinyurl.com/YARA-for-Malware">YARA For Malware Analysis Lab</a>|
-| SSH Brute-Force Investigation with Splunk          | <a href="https://tinyurl.com/splunk-investigations">SSH brute-force investigation Lab</a> 
-| Phishing Email Analysis   | <a href="https://tinyurl.com/phishing-Email-analysis">Phishing Email Lab</a>|
-| Malicious Document Analysis            | <a href="https://tinyurl.com/Malicious-Document-Analysis">Malicious Document Analysis Lab</a>|
-| Data Exfiltration | <a href="https://tinyurl.com/Data-Exfiltration">Data Exfiltration Lab</a>|
+| Malware Analysis with YARA        | <a href="https://tinyurl.com/YARA-for-Malware">YARA For Malware Analysis</a>|
+| SSH Brute-Force Investigation with Splunk          | <a href="https://tinyurl.com/splunk-investigations">SSH brute-force investigation</a> 
+| Phishing Email Analysis   | <a href="https://tinyurl.com/phishing-Email-analysis">Phishing Email</a>|
+| Malicious Document Analysis            | <a href="https://tinyurl.com/Malicious-Document-Analysis">Malicious Document Analysis</a>|
+| Data Exfiltration | <a href="https://tinyurl.com/Data-Exfiltration">Data Exfiltration</a>|
 
 
 
