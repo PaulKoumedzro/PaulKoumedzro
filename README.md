@@ -12,7 +12,7 @@ I'm a cybersecurity specialist focused on protecting digital environments throug
 | Lab                                        | Associated Project         |
 |-----------------------------------------------|----------------------------|
 | Vulnerability Management        | <a href="https://tinyurl.com/Vuln-management">Vulnerability Mangement Implementation</a>|
-| Malware Analysis with YARA        | <a href="https://tinyurl.com/YARA-for-Malware">YARA For Malware Analysis Lab</a>|
+| Threat Hunting       | <a href="https://tinyurl.com/threat-hunting-with-Defender">Threat Hunting with Mircrosft XDR</a>|
 | Malware Analysis with YARA        | <a href="https://tinyurl.com/YARA-for-Malware">YARA For Malware Analysis Lab</a>|
 | Malware Analysis with YARA        | <a href="https://tinyurl.com/YARA-for-Malware">YARA For Malware Analysis</a>|
 | SSH Brute-Force Investigation with Splunk          | <a href="https://tinyurl.com/splunk-investigations">SSH brute-force investigation</a> 
