@@ -13,7 +13,7 @@ I'm a cybersecurity specialist focused on protecting digital environments throug
 |-----------------------------------------------|----------------------------|
 | Vulnerability Management        | <a href="https://tinyurl.com/Vuln-management">Vulnerability Mangement Implementation</a>|
 | Threat Hunting       | <a href="https://tinyurl.com/threat-hunting-with-Defender">Threat Hunting with Mircrosft XDR</a>|
-| Policy Drafting        | <a href="https://tinyurl.com/Internet-Usage-Specific-Policy">Internet Usage Specific Policy</a>|
+| Policy Drafting        | <a href="https://tinyurl.com/Internet-Specific-Policy">Internet Usage Specific Policy</a>|
 | Malware Analysis with YARA        | <a href="https://tinyurl.com/YARA-for-Malware">YARA For Malware Analysis</a>|
 | SSH Brute-Force Investigation with Splunk          | <a href="https://tinyurl.com/splunk-investigations">SSH brute-force investigation</a> 
 | Phishing Email Analysis   | <a href="https://tinyurl.com/phishing-Email-analysis">Phishing Email</a>|
